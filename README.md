@@ -4,10 +4,10 @@ I teach IT and coding, and in my spare time I enjoy building small projects with
 
 🌐 All my projects: [nintanuki.github.io](https://nintanuki.github.io)
 
-- 👾 Learned object-oriented programming from make a [space-themed arcade shooter](https://github.com/nintanuki/star-hero).
-- 🗡️ Made a small graphical [turn-based dungeon crawler](https://github.com/nintanuki/dig-adventure) from a previously text-based game.
-- 🚀 Built a [launcher](https://github.com/nintanuki/arcade-cabinet) for my own games and student-made games.
-- 🧠 Recently started exploring making educational games for teaching [logic gates](https://github.com/nintanuki/circuit-builder) and [typing](https://github.com/nintanuki/typing-hero).
+- 👾 Learned object-oriented programming from make a [space-themed arcade shooter](https://nintanuki.github.io/games/).
+- 🗡️ Made a small graphical [turn-based dungeon crawler](https://nintanuki.github.io/games/) from a previously text-based game.
+- 🚀 Built a [launcher](https://nintanuki.github.io/games/) for my own games and student-made games.
+- 🧠 Recently started exploring making educational games for teaching [logic gates](https://nintanuki.github.io/games/) and [typing](https://nintanuki.github.io/games/).
 - 🎵 Enjoy music, soundtracks, and occasionally making music of my own.
 - 🎓 Life-long learner. Always curious, experimenting, and trying to improve myself.
 
